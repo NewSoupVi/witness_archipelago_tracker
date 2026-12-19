@@ -854,10 +854,6 @@ function symbolLogic(symbol)
 		if progressive_dots >= 4 or (not (progressive_sound_dots and progressive_colored_dots) and progressive_dots >= 3) or (not progressive_sound_dots and not progressive_colored_dots and progressive_dots >= 2) then
 			full_dots.Active = true
 		end
-	elseif symbol == "FullDots" then
-		if not Tracker:FindObjectForCode("independentFullDots").Active then
-			Tracker:FindObjectForCode("Dots").Active = true
-		end
 
 	elseif symbol == "SimpleStars" then
 		Tracker:FindObjectForCode("Stars").Active = true
@@ -866,19 +862,11 @@ function symbolLogic(symbol)
 		if Tracker:FindObjectForCode("progressiveStars").AcquiredCount >= 2 then
 			Tracker:FindObjectForCode("StarSameColor").Active = true
 		end
-	elseif symbol == "StarSameColor" then
-		if not Tracker:FindObjectForCode("independentStarSameColor").Active then
-			Tracker:FindObjectForCode("Stars").Active = true
-		end
 
 	elseif symbol == "progressiveSymmetry" then
 		Tracker:FindObjectForCode("Symmetry").Active = true
 		if Tracker:FindObjectForCode("progressiveSymmetry").AcquiredCount >= 2 then
 			Tracker:FindObjectForCode("ColoredDots").Active = true
-		end
-	elseif symbol == "ColoredDots" then
-		if not Tracker:FindObjectForCode("independentColoredDots").Active then
-			Tracker:FindObjectForCode("Symmetry").Active = true
 		end
 
 	elseif symbol == "progressiveSquares" then
