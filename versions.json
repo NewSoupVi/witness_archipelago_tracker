@@ -1,6 +1,14 @@
 {
 	"versions": [
 		{
+			"package_version": "0.6.8.3",
+			"download_url": "https://github.com/NewSoupVi/witness_archipelago_tracker/releases/download/v0.6.8.3/witness_archipelago_tracker.zip",
+			"sha256": "098A7C9F03D817B2F94366F4B7FA5798A3C5C2C0593DE7E6A322A86CF55BA71F",
+			"changelog": [
+				"Fix Independent Symbols"
+			]
+		},
+		{
 			"package_version": "0.6.8.2",
 			"download_url": "https://github.com/NewSoupVi/witness_archipelago_tracker/releases/download/v0.6.8.2/witness_archipelago_tracker.zip",
 			"sha256": "A8F86FC60985F8E858B6D39995EC35665C545A4FE2EF150D09B46DFFB28134BE",
